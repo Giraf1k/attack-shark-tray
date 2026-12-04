@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime files
+*.lock
+*.log
+
+# Editors & OS junk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
